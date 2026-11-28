@@ -1,5 +1,5 @@
 <div align="left">
-  <h2>Hi, I'm Rayyan</h2>
+  <h2>Everything I can</h2>
   <p>Computer Engineer building across the stack—from analog circuits and microcontrollers to compilers and mobile apps.</p>
 
   <!-- Social Links (Replace URLs with your own) -->
