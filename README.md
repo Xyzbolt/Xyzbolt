@@ -18,7 +18,7 @@
 - **[jlox](https://github.com/Xyzbolt/Jlox)** — Tree-walk interpreter built from scratch, following *Crafting Interpreters*. `Java`
 - **Heterodyne Theremin** — Fully functioning analog Heterodyne theremin built from discrete components.`Electronics` `LTSpice`
 
-### Selected Projects
+### Flutter Projects
 - **[MedAI](https://github.com/Xyzbolt/Medai)** — Hackathon project featuring an AI assistant with tool-calling to autonomously calculate, track, and remind users of caloric intake. `Flutter` `AI`
 - **[TradingApp](https://github.com/Xyzbolt/TradingApp)** — Mobile trading platform featuring real-time quotes, interactive OHLC graphs, and mock portfolio execution. `Flutter`
 
