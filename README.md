@@ -16,7 +16,7 @@
 ### Currently Building
 - **[Educhat](https://github.com/Xyzbolt/Educhat)** — Serverless local-network platform over university Wi-Fi for offline chat and fast file transfers. `Python` `C++` `ESP32`
 - **[jlox](https://github.com/Xyzbolt/Jlox)** — Tree-walk interpreter built from scratch, following *Crafting Interpreters*. `Java`
-- **[Heterodyne Theremin][https://github.com/Xyzbolt/Theremin]** — Fully functioning analog Heterodyne theremin built from discrete components.`Electronics` `LTSpice`
+- **[Heterodyne Theremin](https://github.com/Xyzbolt/Theremin)** — Fully functioning analog Heterodyne theremin built from discrete components.`Electronics` `LTSpice`
 
 ### Flutter Projects
 - **[MedAI](https://github.com/Xyzbolt/Medai)** — Hackathon project featuring an AI assistant with tool-calling to autonomously calculate, track, and remind users of caloric intake. `Flutter` `AI`
